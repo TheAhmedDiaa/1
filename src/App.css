@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #111116;
+  color: #eeeaf5;
+  font-family: Inter, Arial, sans-serif;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  padding: 70px 20px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 750px;
+  padding: 32px;
+  background: #1b1a22;
+  border: 1px solid #302d39;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px #00000030;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 28px 0 15px;
+}
+
+.subtitle {
+  color: #9993a6;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+/* Add task */
+.add-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-input {
+  flex: 1;
+}
+
+.add-button {
+  background: #8154e8 !important;
+  color: white !important;
+  font-weight: 600;
+  border-radius: 9px !important;
+  padding: 0 20px !important;
+}
+
+.add-button:hover {
+  background: #956ef0 !important;
+}
+
+/* Table */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #302d39;
+  border-radius: 10px;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.task-table th {
+  background: #25222e;
+  color: #b8a6e8;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 15px;
+}
+
+.task-table td {
+  padding: 15px;
+  border-top: 1px solid #302d39;
+  color: #ded9e8;
+  font-size: 14px;
+}
+
+.task-table tbody tr:hover {
+  background: #25222e;
+}
+
+/* Delete button */
+.delete-button {
+  background: #3a202b;
+  color: #fb7185;
+  border: none;
+  border-radius: 7px;
+  padding: 8px 13px;
+  font-size: 13px;
+}
+
+.delete-button:hover {
+  background: #572938;
+}
+
+/* Empty state */
+.empty-state {
+  color: #9993a6;
+  text-align: center;
+  padding: 22px;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  #root {
+    padding: 25px 12px;
+  }
+
+  .app-container {
+    padding: 20px 15px;
+  }
+
+  .add-task {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+}
